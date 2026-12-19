@@ -1,18 +1,18 @@
 {
- "checked_at": "2026-12-19 06:52",
+ "checked_at": "2026-12-20 00:34",
  "stage": "매일 점검",
  "problems": [],
  "fixed": [],
  "update": {
-  "added": 0,
-  "latest": 1254,
+  "added": 1,
+  "latest": 1255,
   "error": null
  },
  "model": {
   "basis": "5등",
-  "check": 0.365,
-  "rounds": 993,
-  "last": 1254,
+  "check": 0.367,
+  "rounds": 994,
+  "last": 1255,
   "most": [
    7,
    12,
@@ -34,6 +34,6 @@
    42
   ]
  },
- "last_round": 1254,
+ "last_round": 1255,
  "ok": true
 }
